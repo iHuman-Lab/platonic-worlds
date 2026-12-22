@@ -135,3 +135,6 @@ videos/
 tb_logs/
 /dataset_*/
 /plans/
+
+tests/test_sawyer_assembly.py
+tests/test_sawyer_collection.py

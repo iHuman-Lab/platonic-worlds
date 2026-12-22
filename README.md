@@ -12,7 +12,7 @@ A constraint-space representation learning which can provide a modality-independ
 ├── src/
 │   ├── main.py         # Entry point
 │   ├── utils.py        # Utility functions including skip_run context manager
-│   ├── env/            # CarRacing data collection and replay
+│   ├── env/            # CarRacing and Sawyer collection and replay
 │   ├── data/           # Data loading and saving scripts
 │   ├── dataset/        # Dataset preparation and loaders
 │   ├── stl/            # Physical constraints and STL robustness

@@ -1,13 +1,13 @@
-"""Turn streamed CarRacing tar samples into preprocessed training windows.
+"""Build CarRacing and Sawyer training windows from streamed TAR samples.
 
-Each episode is its own tar, so windows never cross episodes. Within a window of
+Each episode is its own TAR, so windows never cross episodes. Within a window of
 T frames, actions[i] is the action taken between frame i and frame i + 1, so
 there are T - 1 actions. modes[i] is the controller mode that chose actions[i].
 """
 
 from __future__ import annotations
 
-from typing import Iterator
+from collections.abc import Iterator
 
 import numpy as np
 import torch
@@ -76,7 +76,9 @@ STEP_BUILDERS = {
 def build_preprocessor(config: dict) -> ComposePreprocessor:
     """Build the image pipeline from the ordered config['dataset']['preprocess'] list."""
     cfg = config["dataset"]
-    return ComposePreprocessor([STEP_BUILDERS[name](cfg) for name in cfg["preprocess"]])
+    return ComposePreprocessor(
+        [STEP_BUILDERS[name](cfg) for name in cfg["preprocess"]]
+    )
 
 
 def augment_images(images: torch.Tensor, cfg: dict) -> torch.Tensor:
@@ -121,17 +123,32 @@ def sliding_windows(
             yield frames
 
 
-def window_to_state_tensors(frames: list[dict]) -> dict[str, torch.Tensor]:
-    """Stack one window of states, extras, actions and controller info (no images)."""
-    preview = [f["json"]["preview_curvature_abs"] for f in frames[:-1]]
-    preview.append(preview[-1])  # the final observation has no controller diagnostics
+def transition_tensors(frames: list[dict]) -> dict[str, torch.Tensor]:
+    """Pair T observations with the first T-1 outgoing commands."""
     return {
-        "states": torch.from_numpy(np.stack([f["state.npy"] for f in frames])).float(),
-        "extras": torch.from_numpy(np.stack([f["extras.npy"] for f in frames])).float(),
+        "states": torch.from_numpy(
+            np.stack([f["state.npy"] for f in frames])
+        ).float(),
+        "extras": torch.from_numpy(
+            np.stack([f["extras.npy"] for f in frames])
+        ).float(),
         "actions": torch.from_numpy(
             np.stack([f["action.npy"] for f in frames[:-1]])
         ).float(),
-        "modes": torch.tensor([f["json"]["controller_mode"] for f in frames[:-1]]),
+    }
+
+
+def window_to_state_tensors(frames: list[dict]) -> dict[str, torch.Tensor]:
+    """Stack CarRacing transitions and controller diagnostics."""
+    preview = [f["json"]["preview_curvature_abs"] for f in frames[:-1]]
+    preview.append(
+        preview[-1]
+    )  # the final observation has no controller diagnostics
+    return {
+        **transition_tensors(frames),
+        "modes": torch.tensor(
+            [f["json"]["controller_mode"] for f in frames[:-1]]
+        ),
         "preview": torch.tensor(preview).float(),
     }
 
@@ -145,3 +162,37 @@ def window_to_tensors(
     tensors = window_to_state_tensors(frames)
     tensors["images"] = preprocessor(images)
     return tensors
+
+
+def prepare_sawyer_frame(sample, size):
+    if "upper.png" in sample:
+        views = np.stack(
+            [sample.pop(key) for key in ("upper.png", "lower.png")]
+        )
+        images = torch.from_numpy(views).permute(0, 3, 1, 2)
+        sample["images"] = Resize(size)(images.float() / 255).clamp_(0, 1)
+    return sample
+
+
+def sawyer_window_to_tensors(frames, scenes):
+    metadata = [frame["json"] for frame in frames]
+    result = {
+        **transition_tensors(frames),
+        "modes": [item["stage"] for item in metadata[:-1]],
+        "time_s": np.array([item["time_s"] for item in metadata]),
+        "clearance_valid": np.array([m["clearance_valid"] for m in metadata]),
+        "scene": scenes[frames[0]["__url__"]],
+    }
+    if "images" in frames[0]:
+        result["images"] = torch.stack([f["images"] for f in frames])
+    return result
+
+
+def scene_arrays(scene):
+    """Keep poses and calibration matrices intact during batch collation."""
+    return {
+        key: scene_arrays(value)
+        if isinstance(value, dict)
+        else np.asarray(value, dtype=np.float32)
+        for key, value in scene.items()
+    }
