@@ -55,5 +55,189 @@ collect:
 
 # Env episode replay ---------------------------------------------------
 preview:
-  episode: 'dataset/episode_00000.tar' # episode tar
+  episode: 'dataset_recovery/pilot/recovery/episode_00000.tar' # episode tar
   fps: 50 # playback frame rate (50 = real time)
+
+# STL-JEPA recovery study -----------------------------------------------
+# After leaving the center zone, the car has to get back and stay.
+task:
+  center: 2.0 # the car is in the center zone within this distance of the road center
+  stay: 8 # recorded steps it has to stay after entering, about half a second
+  window: 30 # future steps the model imagines, 1.8 seconds
+  skip_intro: 20 # ignore the zoom-in at the start of each track
+
+# Recovery study recordings (task 2) -------------------------------------
+# Self-contained: editing `collect` above does not change these recordings.
+collect_recovery:
+  output_root: 'dataset_recovery/full' # each run goes to output_root/<run name>; the 2-track pilot is in 'dataset_recovery/pilot'
+  common: # settings shared by all three runs
+    episodes: 50 # tracks per run; the pilot used 2
+    max_steps: 1200 # recorded steps per track, 72 s
+    frame_skip: 3 # simulator steps per recorded step, so one step is 0.06 s
+    collection_mode: 'images'
+    image_resolution: 'low'
+    render: False
+    domain_randomize: False
+    max_speed: 48.0
+    corner_speed: 16.0
+    speed_scale: [0.96, 1.0]
+    babble_steps: [3, 8]
+    babble_amp: 0.35
+    abort_spin: False
+  runs: # per-run settings; first track seed, incremented per episode
+    normal:
+      seed: 60000
+      exploration: 0.08
+      safe_exploration: True
+      boundary_recovery: True
+      babble_prob: 0.0
+    recovery:
+      seed: 61000
+      exploration: 0.3
+      safe_exploration: False
+      boundary_recovery: True
+      babble_prob: 0.02
+    failure:
+      seed: 62000
+      exploration: 0.4
+      safe_exploration: False
+      boundary_recovery: False
+      babble_prob: 0.02
+
+# Recovery study pieces (task 3) -----------------------------------------
+# Replaces the matching keys of `dataset` for this study; `dataset` itself is unchanged.
+recovery_data:
+  root: 'dataset_recovery/full' # folder of run subfolders, each with data_info.json and episode tars
+  split_file: 'results/stl_recovery/split.json' # written once in task 3; later tasks read it instead of splitting again
+  trials_file: 'results/stl_recovery/trials.json' # train and val trials: run, seed, exit step, outcome
+  counts_file: 'results/stl_recovery/task3_counts.json' # trials, outcomes and windows per split and run
+  val_per_run: 7 # held-out tracks per run for validation
+  test_per_run: 10 # held-out tracks per run for testing, not opened before task 6
+  window_length: 32 # frames per piece: the context frames, then task.window future steps
+  stride: 1 # recorded steps between training-window starts
+  stop_speed: 1.0 # world/s; a training window is left out if the car is below this at every frame
+  timing_runs: ['recovery', 'failure'] # runs in the timing check; normal is left out because the car almost always settles
+  min_timing_share: 0.15 # task 3 check: left again + back too late, as a share of the trials in timing_runs
+
+# Recovery study world model (task 4) ------------------------------------
+# Top-level settings replaced only for this study; the defaults above and in models.yaml are unchanged.
+world_model:
+  overrides:
+    conv_jepa_horizon: 30 # predict 30 steps, 1.8 s, the length of a trial's future
+    conv_jepa_constraint_weight: 0 # no constraint loss: learn from images and actions only
+    conv_jepa_stl_weight: 0 # no STL loss
+    conv_jepa_checkpoint: 'checkpoints/stl_recovery/world_model.ckpt'
+    conv_jepa_log_name: 'stl_recovery/world_model' # TensorBoard run name under log_dir
+    conv_jepa_select_by: 'val/jepa_last' # keep the epoch with the lowest val prediction error at step 30
+    conv_jepa_ema: 0.996 # slower teacher than the default 0.99, so the targets move less between epochs
+    conv_jepa_cosine_lr: True # decay the learning rate to 0 over the epochs
+    epochs: 20 # about 2.7 min each on the RTX 3090; at most 3 hours of training in all
+  results_file: 'results/stl_recovery/task4_world_model.json' # final validation metrics
+
+# Recovery study readout (task 5) ----------------------------------------
+# Reads e_y from the frozen task 4 teacher's embedding of real frames; the
+# imagined future in task 6 was trained to match that embedding.
+readout:
+  hidden: 128 # hidden units of the small network
+  lr: 0.001
+  epochs: 200 # fixed; val is not used to choose an epoch
+  target_clip: 6.67 # train targets capped at the road half-width, so unreadable far-off-road frames can't dominate the fit
+  batch_size: 512 # embeddings per step; they are computed once and kept in memory
+  input_noise: 0.3 # std of fresh noise added to train embeddings, so the readout still reads imagined ones; fixed, not tuned on val
+  checkpoint: 'checkpoints/stl_recovery/readout.pt'
+  results_file: 'results/stl_recovery/task5_readout.json' # train and val errors next to the mean guess
+
+# Recovery study comparison (task 6) -------------------------------------
+# Scores A (true positions), B (readout on real future frames) and C (readout on the
+# imagined future) for every trial; distance errors use readout.target_clip as the cap.
+compare:
+  split: 'test' # run once on 2026-12-18, after the val results were reviewed
+  accurate_share: 0.5 # "how often" counts wrong verdicts among this share of trials with the smallest C error
+  deciding_ratio: 2.0 # C is wrong "mainly at the deciding step" if its error there is at least this times its average
+  trials_file: 'results/stl_recovery/task6_trials.json' # per trial: scores, verdicts and errors, one section per split
+  results_file: 'results/stl_recovery/task6_summary.json' # how often and why, one section per split
+
+# Recovery study readout matrix (task 8) ---------------------------------
+# Frozen task 4 model; per-step readouts fitted on recorded or imagined embeddings
+# of train trials and evaluated on val trials only. The test split is never read.
+readout_matrix:
+  fit_split: 'train' # readouts and the constant baseline are fitted on these trials
+  eval_split: 'val' # everything is evaluated here; these two are the only sections read from recovery_data.trials_file
+  deadline: 22 # latest start of the 9-step stay, counted from the first future step (task.window - task.stay); hold is task.stay
+  chunk_trials: 64 # trials decoded and embedded at a time
+  embeddings_file: 'checkpoints/stl_recovery/task8_embeddings.pt' # recorded and imagined embeddings, trials and checks; large, not tracked
+  results_file: 'results/stl_recovery/task8_readout_matrix.json' # checks, checkpoint identities and results, one section per stage
+  targets: ['offset', 'margin'] # signed offset first, then direct margin; changes are second minus first
+  repeat_seeds: [1, 2, 3, 4] # extra seeds after random_state, the same for every target and noise level
+  ablation_noise: 0.0 # second noise level, after readout.input_noise
+  trials_file: 'results/stl_recovery/task8_trials.json' # per trial: true score and every head's score, by condition and target
+  quantiles: [0.05, 0.25, 0.5, 0.75, 0.95] # reported levels of each head's predicted robustness
+  heads_dir: 'checkpoints/stl_recovery/task8_heads' # fitted heads, one file per target, noise, seed and embedding source
+  bootstrap: # paired: every method is scored on the same resamples; whole val tracks are drawn, per collection run; seed is random_state
+    resamples: 2000
+    level: 0.95 # central percentile interval
+
+# Recovery study action control (task 9A) ---------------------------------
+# Frozen task 4 model and the task 8 sigma = readout.input_noise margin heads; train and val only, test never read.
+action_control:
+  target: 'margin' # which task 8 heads to load; both fitted sources, every seed, at readout.input_noise
+  permutations: 20 # within-mode action swaps per split, drawn with random_state; the same swaps for every head and seed
+  inputs_file: 'checkpoints/stl_recovery/task9a_rollout_inputs.pt' # start latents and actions per trial, with checks; not tracked
+  results_file: 'results/stl_recovery/task9a_action_control.json' # checks, then per split: score, error and ranking shifts by mode
+
+# Recovery study temporal-loss gradient check (task 9A) ------------------
+# Backward of the temporal loss alone through the random_state heads; no optimizer step, train trials only.
+temporal_gradient:
+  batches: 4 # train batches, drawn with random_state; each must contain settled and failed trials
+  batch_trials: 64 # trials per batch
+
+# Recovery study predictor fine-tuning (task 9B) --------------------------
+# Only the predictor and action embedding of the frozen task 4 model learn, on the cached train exit trials.
+predictor_finetune:
+  inner_holdout_per_run: 7 # train tracks per run held out for choices made on train only, like val's 7 per run
+  inner_split_file: 'results/stl_recovery/task9b_inner_split.json' # written once; refuses to be replaced
+  inner_readout_file: 'checkpoints/stl_recovery/task9b_inner_readout.pt' # task 8 recorded seed head's recipe on inner_fit only; for choices on train
+  results_file: 'results/stl_recovery/task9b_predictor_finetune.json' # gradient scales, selection and comparison, one section each
+  batch_trials: 64 # trials per update and per gradient-scale batch
+  scale_batches: 10 # inner_fit batches for measuring each loss term's gradient norm before choosing weights
+  snapshot_updates: [250, 500, 1000, 2000] # update counts at which the predictor is kept; the largest is the common budget, the rest are learning curves
+  jepa_weight: 1.0 # weight of the JEPA term in every setting
+  lr_grid: [3.0e-4, 1.0e-4, 3.0e-5, 1.0e-5] # fine-tuning rates tried with JEPA only, before any weight; task 4 ended its cosine schedule at 0
+  lr: 3.0e-5 # chosen from selection_lr: 1e-4 had the lowest holdout error at the budget by 0.002 but spiked above task 4 mid-run; 3e-5 never did
+  chosen_weights: # from selection_choice; margin sits at its grid edge and was kept without widening; both reuses the pair untuned
+    margin: 10.0
+    robustness: 1.0
+  comparison_dir: 'checkpoints/stl_recovery/task9b_predictors' # final predictor and action-embedding weights of each comparison run; never overwritten
+  val_scores_file: 'checkpoints/stl_recovery/task9b_val_scores.pt' # per-trial val robustness of every predictor and reader, for the paired bootstrap; never overwritten
+  action_scores_file: 'checkpoints/stl_recovery/task9b_action_scores.pt' # per-trial val scores under task 9A's action swaps and repeated start, per predictor and reader; never overwritten
+  comparisons: # after minus before on val, paired by seed and reader over the same track resamples; the first is the primary
+    - [both, margin]
+    - [robustness, margin]
+    - [margin, jepa]
+    - [robustness, jepa]
+    - [both, jepa]
+    - [jepa, task4]
+  weight_grid: # auxiliary weights tried one term at a time on inner_holdout; the chosen pair is reused unchanged in +both
+    margin: [0.1, 1.0, 10.0]
+    robustness: [0.1, 1.0, 10.0]
+
+# Task 9C: what temporal supervision changed, from the saved task 9B predictors (no retraining) -----
+temporal_analysis:
+  traces_file: 'checkpoints/stl_recovery/task9c_margin_traces.pt' # per-step margins every reader reads from val and train rollouts and recorded val latents; never overwritten
+  results_file: 'results/stl_recovery/task9c_temporal_analysis.json' # every 9C analysis, one section each
+  boundary_bins: [0.0, 0.25, 0.5, 1.0] # edges of the |true robustness| bins near the satisfaction boundary, in margin units; the last bin is open; fixed before any result
+  primary: # 9C-4 rule, fixed before any result: an interval of the shift-corrected difference that holds 0 reads as 'the gain was a shift'; one that excludes 0 in the first setting's favour reads as 'more than a shift'
+    group: independent # task 8 heads never trained against
+    metric: robustness_mae
+    comparisons: [margin_minus_jepa, both_minus_margin]
+
+temporal_generalization:
+  results_file: 'results/stl_recovery/task10a_temporal_generalization.json' # every 10A analysis, one section each
+  training_requirement: [22, 8] # [deadline D, hold L] the 9B robustness loss was trained with
+  requirements: [[14, 4], [14, 8], [14, 12], [18, 4], [18, 8], [18, 12], [22, 4], [22, 8], [26, 4]] # every [D, L] with D + L <= 30 evaluated; chosen from train labels only
+  primary: # fixed before any result; advantage A = MAE(baseline) - MAE(alternative), positive favours the alternative
+    group: independent # task 8 heads never trained against
+    metric: robustness_mae # shift-corrected is primary; uncorrected is reported as the zero-shot evaluation
+    baseline: margin
+    alternative: both # primary comparison
+    secondary: robustness # secondary comparison, same baseline

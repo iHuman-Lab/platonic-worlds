@@ -1,0 +1,7664 @@
+{
+ "train": [
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 24,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 83,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 203,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 289,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 330,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 361,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62038,
+   "path": "dataset_recovery/full/failure/episode_00038.tar",
+   "exit_step": 399,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 60,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 158,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 210,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 253,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 499,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 560,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 607,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 638,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 707,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 755,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62029,
+   "path": "dataset_recovery/full/failure/episode_00029.tar",
+   "exit_step": 807,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 39,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 78,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 164,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 212,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 301,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 415,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 499,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 592,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 660,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 744,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 845,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 934,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 983,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 1035,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62024,
+   "path": "dataset_recovery/full/failure/episode_00024.tar",
+   "exit_step": 1134,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 95,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 160,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 195,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 257,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 351,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 441,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 921,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 998,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 1039,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 1091,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62034,
+   "path": "dataset_recovery/full/failure/episode_00034.tar",
+   "exit_step": 1125,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 24,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 70,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 120,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 168,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 220,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 365,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 482,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62009,
+   "path": "dataset_recovery/full/failure/episode_00009.tar",
+   "exit_step": 638,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 39,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 95,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 168,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 208,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 266,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 364,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 396,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 433,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 509,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 585,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 653,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 726,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 785,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 851,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 907,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 983,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 1034,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 1112,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62028,
+   "path": "dataset_recovery/full/failure/episode_00028.tar",
+   "exit_step": 1161,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 21,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 67,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 178,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 215,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 292,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 330,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 362,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 424,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 461,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 532,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 569,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 631,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62021,
+   "path": "dataset_recovery/full/failure/episode_00021.tar",
+   "exit_step": 704,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 30,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 116,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 151,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 196,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 701,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 772,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 812,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 855,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 931,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 1006,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 1056,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62026,
+   "path": "dataset_recovery/full/failure/episode_00026.tar",
+   "exit_step": 1107,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 32,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 139,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 207,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 257,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 432,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 480,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 549,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62041,
+   "path": "dataset_recovery/full/failure/episode_00041.tar",
+   "exit_step": 615,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 42,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 154,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 248,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 292,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 380,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 432,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 497,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 555,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 613,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 660,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 732,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 780,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 836,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 878,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 1000,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 1072,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62016,
+   "path": "dataset_recovery/full/failure/episode_00016.tar",
+   "exit_step": 1108,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 36,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 72,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 176,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 297,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 364,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 429,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62042,
+   "path": "dataset_recovery/full/failure/episode_00042.tar",
+   "exit_step": 1129,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 24,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 189,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 252,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 328,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 377,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 463,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 595,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 648,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 705,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 751,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 812,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 910,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 955,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 1079,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62032,
+   "path": "dataset_recovery/full/failure/episode_00032.tar",
+   "exit_step": 1135,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 57,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 104,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 211,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 258,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 379,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 485,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62015,
+   "path": "dataset_recovery/full/failure/episode_00015.tar",
+   "exit_step": 563,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 40,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 131,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 172,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 247,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 392,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 437,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 481,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 523,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 594,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 648,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 711,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 745,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 794,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 854,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 968,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 1051,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 1093,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62003,
+   "path": "dataset_recovery/full/failure/episode_00003.tar",
+   "exit_step": 1148,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 28,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 79,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 138,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 206,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 249,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 362,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 408,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 461,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 497,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 529,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 590,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 679,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62044,
+   "path": "dataset_recovery/full/failure/episode_00044.tar",
+   "exit_step": 712,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 108,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 183,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 214,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 277,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 357,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 415,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 492,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62030,
+   "path": "dataset_recovery/full/failure/episode_00030.tar",
+   "exit_step": 555,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62010,
+   "path": "dataset_recovery/full/failure/episode_00010.tar",
+   "exit_step": 29,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62010,
+   "path": "dataset_recovery/full/failure/episode_00010.tar",
+   "exit_step": 80,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62010,
+   "path": "dataset_recovery/full/failure/episode_00010.tar",
+   "exit_step": 115,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62010,
+   "path": "dataset_recovery/full/failure/episode_00010.tar",
+   "exit_step": 232,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62010,
+   "path": "dataset_recovery/full/failure/episode_00010.tar",
+   "exit_step": 307,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 39,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 90,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 122,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 174,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 761,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 802,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62043,
+   "path": "dataset_recovery/full/failure/episode_00043.tar",
+   "exit_step": 891,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 50,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 109,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 195,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 336,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 461,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 606,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 688,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 729,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 760,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 799,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 929,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 990,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62006,
+   "path": "dataset_recovery/full/failure/episode_00006.tar",
+   "exit_step": 1102,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 39,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 100,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 185,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 576,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 656,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 691,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 744,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 816,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 850,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 964,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 1025,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 1063,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62011,
+   "path": "dataset_recovery/full/failure/episode_00011.tar",
+   "exit_step": 1110,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 49,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 92,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 142,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 180,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 250,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 342,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 404,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 529,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 582,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62022,
+   "path": "dataset_recovery/full/failure/episode_00022.tar",
+   "exit_step": 629,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62019,
+   "path": "dataset_recovery/full/failure/episode_00019.tar",
+   "exit_step": 149,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62019,
+   "path": "dataset_recovery/full/failure/episode_00019.tar",
+   "exit_step": 218,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62019,
+   "path": "dataset_recovery/full/failure/episode_00019.tar",
+   "exit_step": 263,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62019,
+   "path": "dataset_recovery/full/failure/episode_00019.tar",
+   "exit_step": 309,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62019,
+   "path": "dataset_recovery/full/failure/episode_00019.tar",
+   "exit_step": 432,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62019,
+   "path": "dataset_recovery/full/failure/episode_00019.tar",
+   "exit_step": 480,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 78,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 150,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 192,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 261,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 382,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 439,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 506,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62035,
+   "path": "dataset_recovery/full/failure/episode_00035.tar",
+   "exit_step": 611,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 50,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 213,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 285,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 347,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 391,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 468,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62000,
+   "path": "dataset_recovery/full/failure/episode_00000.tar",
+   "exit_step": 624,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 37,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 208,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 269,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 312,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 361,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 397,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 430,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62012,
+   "path": "dataset_recovery/full/failure/episode_00012.tar",
+   "exit_step": 475,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 75,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 166,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 215,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 253,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 301,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 348,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 398,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62014,
+   "path": "dataset_recovery/full/failure/episode_00014.tar",
+   "exit_step": 1143,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 71,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 130,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 221,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 252,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 288,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 324,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 360,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 438,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 569,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62048,
+   "path": "dataset_recovery/full/failure/episode_00048.tar",
+   "exit_step": 690,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 32,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 78,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 189,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 254,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 322,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 371,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 430,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 497,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 537,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 596,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 639,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 680,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 734,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 768,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 844,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 877,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 923,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 1051,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62002,
+   "path": "dataset_recovery/full/failure/episode_00002.tar",
+   "exit_step": 1124,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 25,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 77,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 163,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 287,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 344,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 415,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 477,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 516,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62036,
+   "path": "dataset_recovery/full/failure/episode_00036.tar",
+   "exit_step": 625,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 68,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 714,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 780,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 881,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 969,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 1060,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62033,
+   "path": "dataset_recovery/full/failure/episode_00033.tar",
+   "exit_step": 1126,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 58,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 94,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 139,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 412,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 452,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 510,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 546,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 685,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 740,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62001,
+   "path": "dataset_recovery/full/failure/episode_00001.tar",
+   "exit_step": 809,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 57,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 108,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 147,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 217,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 266,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 336,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62013,
+   "path": "dataset_recovery/full/failure/episode_00013.tar",
+   "exit_step": 454,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 30,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 110,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 142,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 178,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 278,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 338,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 455,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 494,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 871,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62008,
+   "path": "dataset_recovery/full/failure/episode_00008.tar",
+   "exit_step": 943,
+   "outcome": "never back"
+  },
+  {
+   "run": "normal",
+   "seed": 60006,
+   "path": "dataset_recovery/full/normal/episode_00006.tar",
+   "exit_step": 46,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60006,
+   "path": "dataset_recovery/full/normal/episode_00006.tar",
+   "exit_step": 166,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60006,
+   "path": "dataset_recovery/full/normal/episode_00006.tar",
+   "exit_step": 201,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60006,
+   "path": "dataset_recovery/full/normal/episode_00006.tar",
+   "exit_step": 314,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60006,
+   "path": "dataset_recovery/full/normal/episode_00006.tar",
+   "exit_step": 396,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60006,
+   "path": "dataset_recovery/full/normal/episode_00006.tar",
+   "exit_step": 464,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 72,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 103,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 179,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 216,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 274,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 329,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 411,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 469,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60008,
+   "path": "dataset_recovery/full/normal/episode_00008.tar",
+   "exit_step": 533,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 150,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 201,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 292,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 351,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 407,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 465,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 521,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60014,
+   "path": "dataset_recovery/full/normal/episode_00014.tar",
+   "exit_step": 609,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 50,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 162,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 224,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 286,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 351,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 400,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60015,
+   "path": "dataset_recovery/full/normal/episode_00015.tar",
+   "exit_step": 493,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 199,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 233,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 297,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 343,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 419,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 486,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60004,
+   "path": "dataset_recovery/full/normal/episode_00004.tar",
+   "exit_step": 590,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60009,
+   "path": "dataset_recovery/full/normal/episode_00009.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60009,
+   "path": "dataset_recovery/full/normal/episode_00009.tar",
+   "exit_step": 166,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60009,
+   "path": "dataset_recovery/full/normal/episode_00009.tar",
+   "exit_step": 218,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60009,
+   "path": "dataset_recovery/full/normal/episode_00009.tar",
+   "exit_step": 356,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60009,
+   "path": "dataset_recovery/full/normal/episode_00009.tar",
+   "exit_step": 434,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60009,
+   "path": "dataset_recovery/full/normal/episode_00009.tar",
+   "exit_step": 562,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 136,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 189,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 256,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 294,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 365,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 425,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60025,
+   "path": "dataset_recovery/full/normal/episode_00025.tar",
+   "exit_step": 581,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 85,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 168,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 206,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 268,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 336,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 399,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 451,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60021,
+   "path": "dataset_recovery/full/normal/episode_00021.tar",
+   "exit_step": 549,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60035,
+   "path": "dataset_recovery/full/normal/episode_00035.tar",
+   "exit_step": 42,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60035,
+   "path": "dataset_recovery/full/normal/episode_00035.tar",
+   "exit_step": 221,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60035,
+   "path": "dataset_recovery/full/normal/episode_00035.tar",
+   "exit_step": 265,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60035,
+   "path": "dataset_recovery/full/normal/episode_00035.tar",
+   "exit_step": 338,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60035,
+   "path": "dataset_recovery/full/normal/episode_00035.tar",
+   "exit_step": 461,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60035,
+   "path": "dataset_recovery/full/normal/episode_00035.tar",
+   "exit_step": 528,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60033,
+   "path": "dataset_recovery/full/normal/episode_00033.tar",
+   "exit_step": 79,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60033,
+   "path": "dataset_recovery/full/normal/episode_00033.tar",
+   "exit_step": 198,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60033,
+   "path": "dataset_recovery/full/normal/episode_00033.tar",
+   "exit_step": 279,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60033,
+   "path": "dataset_recovery/full/normal/episode_00033.tar",
+   "exit_step": 366,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60033,
+   "path": "dataset_recovery/full/normal/episode_00033.tar",
+   "exit_step": 449,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 133,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 179,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 251,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 341,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 432,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 496,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 565,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60013,
+   "path": "dataset_recovery/full/normal/episode_00013.tar",
+   "exit_step": 669,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 133,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 201,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 252,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 310,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 378,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 452,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60027,
+   "path": "dataset_recovery/full/normal/episode_00027.tar",
+   "exit_step": 579,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 42,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 142,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 205,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 324,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 384,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 452,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 500,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60043,
+   "path": "dataset_recovery/full/normal/episode_00043.tar",
+   "exit_step": 568,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 68,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 101,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 197,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 247,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 319,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 382,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60044,
+   "path": "dataset_recovery/full/normal/episode_00044.tar",
+   "exit_step": 430,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60003,
+   "path": "dataset_recovery/full/normal/episode_00003.tar",
+   "exit_step": 74,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60003,
+   "path": "dataset_recovery/full/normal/episode_00003.tar",
+   "exit_step": 234,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60003,
+   "path": "dataset_recovery/full/normal/episode_00003.tar",
+   "exit_step": 293,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60003,
+   "path": "dataset_recovery/full/normal/episode_00003.tar",
+   "exit_step": 365,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60003,
+   "path": "dataset_recovery/full/normal/episode_00003.tar",
+   "exit_step": 436,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60003,
+   "path": "dataset_recovery/full/normal/episode_00003.tar",
+   "exit_step": 531,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60007,
+   "path": "dataset_recovery/full/normal/episode_00007.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60007,
+   "path": "dataset_recovery/full/normal/episode_00007.tar",
+   "exit_step": 247,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60007,
+   "path": "dataset_recovery/full/normal/episode_00007.tar",
+   "exit_step": 283,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60007,
+   "path": "dataset_recovery/full/normal/episode_00007.tar",
+   "exit_step": 368,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60007,
+   "path": "dataset_recovery/full/normal/episode_00007.tar",
+   "exit_step": 433,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60007,
+   "path": "dataset_recovery/full/normal/episode_00007.tar",
+   "exit_step": 514,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 45,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 140,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 228,
+   "outcome": "left again"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 308,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 351,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 399,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 453,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 507,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60023,
+   "path": "dataset_recovery/full/normal/episode_00023.tar",
+   "exit_step": 590,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 74,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 207,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 259,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 298,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 351,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 464,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60005,
+   "path": "dataset_recovery/full/normal/episode_00005.tar",
+   "exit_step": 518,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 42,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 188,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 256,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 306,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 363,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 414,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 463,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60026,
+   "path": "dataset_recovery/full/normal/episode_00026.tar",
+   "exit_step": 559,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60032,
+   "path": "dataset_recovery/full/normal/episode_00032.tar",
+   "exit_step": 46,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60032,
+   "path": "dataset_recovery/full/normal/episode_00032.tar",
+   "exit_step": 172,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60032,
+   "path": "dataset_recovery/full/normal/episode_00032.tar",
+   "exit_step": 323,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60032,
+   "path": "dataset_recovery/full/normal/episode_00032.tar",
+   "exit_step": 391,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60032,
+   "path": "dataset_recovery/full/normal/episode_00032.tar",
+   "exit_step": 427,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60032,
+   "path": "dataset_recovery/full/normal/episode_00032.tar",
+   "exit_step": 529,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 46,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 149,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 247,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 282,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 338,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 389,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 422,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 477,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60022,
+   "path": "dataset_recovery/full/normal/episode_00022.tar",
+   "exit_step": 579,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 46,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 134,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 180,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 265,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 335,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 413,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 503,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 571,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60045,
+   "path": "dataset_recovery/full/normal/episode_00045.tar",
+   "exit_step": 673,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60010,
+   "path": "dataset_recovery/full/normal/episode_00010.tar",
+   "exit_step": 81,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60010,
+   "path": "dataset_recovery/full/normal/episode_00010.tar",
+   "exit_step": 266,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60010,
+   "path": "dataset_recovery/full/normal/episode_00010.tar",
+   "exit_step": 347,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60010,
+   "path": "dataset_recovery/full/normal/episode_00010.tar",
+   "exit_step": 399,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60010,
+   "path": "dataset_recovery/full/normal/episode_00010.tar",
+   "exit_step": 463,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60010,
+   "path": "dataset_recovery/full/normal/episode_00010.tar",
+   "exit_step": 548,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 45,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 199,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 231,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 292,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 333,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 417,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 474,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 506,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 554,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60029,
+   "path": "dataset_recovery/full/normal/episode_00029.tar",
+   "exit_step": 655,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 76,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 110,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 184,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 228,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 290,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 374,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 417,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 479,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 539,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60031,
+   "path": "dataset_recovery/full/normal/episode_00031.tar",
+   "exit_step": 584,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 137,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 205,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 259,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 348,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 422,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 480,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60001,
+   "path": "dataset_recovery/full/normal/episode_00001.tar",
+   "exit_step": 568,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 169,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 230,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 282,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 314,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 361,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 437,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 520,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 568,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60049,
+   "path": "dataset_recovery/full/normal/episode_00049.tar",
+   "exit_step": 659,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 76,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 173,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 231,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 319,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 382,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 446,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60017,
+   "path": "dataset_recovery/full/normal/episode_00017.tar",
+   "exit_step": 506,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 42,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 143,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 278,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 339,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 391,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 465,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60039,
+   "path": "dataset_recovery/full/normal/episode_00039.tar",
+   "exit_step": 564,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60041,
+   "path": "dataset_recovery/full/normal/episode_00041.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60041,
+   "path": "dataset_recovery/full/normal/episode_00041.tar",
+   "exit_step": 235,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60041,
+   "path": "dataset_recovery/full/normal/episode_00041.tar",
+   "exit_step": 305,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60041,
+   "path": "dataset_recovery/full/normal/episode_00041.tar",
+   "exit_step": 362,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60041,
+   "path": "dataset_recovery/full/normal/episode_00041.tar",
+   "exit_step": 454,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60041,
+   "path": "dataset_recovery/full/normal/episode_00041.tar",
+   "exit_step": 540,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 142,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 233,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 280,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 350,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 483,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 534,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60012,
+   "path": "dataset_recovery/full/normal/episode_00012.tar",
+   "exit_step": 639,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60040,
+   "path": "dataset_recovery/full/normal/episode_00040.tar",
+   "exit_step": 45,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60040,
+   "path": "dataset_recovery/full/normal/episode_00040.tar",
+   "exit_step": 120,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60040,
+   "path": "dataset_recovery/full/normal/episode_00040.tar",
+   "exit_step": 218,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60040,
+   "path": "dataset_recovery/full/normal/episode_00040.tar",
+   "exit_step": 348,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60040,
+   "path": "dataset_recovery/full/normal/episode_00040.tar",
+   "exit_step": 415,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60040,
+   "path": "dataset_recovery/full/normal/episode_00040.tar",
+   "exit_step": 500,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 42,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 130,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 182,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 252,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 288,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 367,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60042,
+   "path": "dataset_recovery/full/normal/episode_00042.tar",
+   "exit_step": 529,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 32,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 75,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 171,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 238,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 288,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 351,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 488,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 523,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61037,
+   "path": "dataset_recovery/full/recovery/episode_00037.tar",
+   "exit_step": 576,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 79,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 144,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 221,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 267,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 303,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 359,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 410,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 726,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 781,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 826,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61039,
+   "path": "dataset_recovery/full/recovery/episode_00039.tar",
+   "exit_step": 922,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 32,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 168,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 244,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 304,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 336,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 391,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 479,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 535,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61016,
+   "path": "dataset_recovery/full/recovery/episode_00016.tar",
+   "exit_step": 623,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 29,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 158,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 242,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 277,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 375,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 516,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 553,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 621,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 688,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61038,
+   "path": "dataset_recovery/full/recovery/episode_00038.tar",
+   "exit_step": 768,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 46,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 83,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 168,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 234,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 281,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 343,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 392,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 447,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 540,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 585,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61049,
+   "path": "dataset_recovery/full/recovery/episode_00049.tar",
+   "exit_step": 668,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 45,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 78,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 128,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 432,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 536,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 635,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 764,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 1125,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61002,
+   "path": "dataset_recovery/full/recovery/episode_00002.tar",
+   "exit_step": 1158,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 25,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 115,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 161,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 233,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 287,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 428,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 466,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 545,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 579,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 635,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61020,
+   "path": "dataset_recovery/full/recovery/episode_00020.tar",
+   "exit_step": 670,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 58,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 122,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 205,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 275,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 327,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 446,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61044,
+   "path": "dataset_recovery/full/recovery/episode_00044.tar",
+   "exit_step": 541,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 34,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 79,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 120,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 151,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 269,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 408,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 460,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 502,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61022,
+   "path": "dataset_recovery/full/recovery/episode_00022.tar",
+   "exit_step": 564,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 102,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 177,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 238,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 310,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 369,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 435,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 474,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 517,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 566,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 636,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61011,
+   "path": "dataset_recovery/full/recovery/episode_00011.tar",
+   "exit_step": 1011,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 72,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 139,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 189,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 232,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 282,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 350,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 403,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 442,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 488,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 526,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 622,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61017,
+   "path": "dataset_recovery/full/recovery/episode_00017.tar",
+   "exit_step": 709,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 105,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 391,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 461,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 492,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 542,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 653,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 739,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 857,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61036,
+   "path": "dataset_recovery/full/recovery/episode_00036.tar",
+   "exit_step": 910,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 39,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 80,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 119,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 184,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 322,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 395,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 445,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 528,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 559,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61034,
+   "path": "dataset_recovery/full/recovery/episode_00034.tar",
+   "exit_step": 604,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 72,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 107,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 166,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 199,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 310,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 344,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 413,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 547,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61024,
+   "path": "dataset_recovery/full/recovery/episode_00024.tar",
+   "exit_step": 629,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 39,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 110,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 159,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 208,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 241,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 302,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 371,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 414,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 653,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 686,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 722,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61012,
+   "path": "dataset_recovery/full/recovery/episode_00012.tar",
+   "exit_step": 856,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 78,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 109,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 193,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 236,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 337,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 418,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 474,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 579,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61014,
+   "path": "dataset_recovery/full/recovery/episode_00014.tar",
+   "exit_step": 632,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 96,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 143,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 237,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 303,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 335,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 388,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 445,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 477,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 589,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61047,
+   "path": "dataset_recovery/full/recovery/episode_00047.tar",
+   "exit_step": 679,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61026,
+   "path": "dataset_recovery/full/recovery/episode_00026.tar",
+   "exit_step": 48,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61026,
+   "path": "dataset_recovery/full/recovery/episode_00026.tar",
+   "exit_step": 130,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61026,
+   "path": "dataset_recovery/full/recovery/episode_00026.tar",
+   "exit_step": 229,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61026,
+   "path": "dataset_recovery/full/recovery/episode_00026.tar",
+   "exit_step": 307,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61026,
+   "path": "dataset_recovery/full/recovery/episode_00026.tar",
+   "exit_step": 390,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61026,
+   "path": "dataset_recovery/full/recovery/episode_00026.tar",
+   "exit_step": 496,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 45,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 86,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 137,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 205,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 279,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 363,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 422,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 485,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 544,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61000,
+   "path": "dataset_recovery/full/recovery/episode_00000.tar",
+   "exit_step": 675,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 88,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 119,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 231,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 306,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 361,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 423,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 544,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 651,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 733,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61010,
+   "path": "dataset_recovery/full/recovery/episode_00010.tar",
+   "exit_step": 821,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 67,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 112,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 224,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 290,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 345,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 491,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 522,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 553,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 612,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61027,
+   "path": "dataset_recovery/full/recovery/episode_00027.tar",
+   "exit_step": 669,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 26,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 115,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 164,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 216,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 304,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 359,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 508,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 572,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 626,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61018,
+   "path": "dataset_recovery/full/recovery/episode_00018.tar",
+   "exit_step": 696,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 26,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 99,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 171,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 207,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 240,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 314,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 425,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 479,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 588,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61041,
+   "path": "dataset_recovery/full/recovery/episode_00041.tar",
+   "exit_step": 638,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61001,
+   "path": "dataset_recovery/full/recovery/episode_00001.tar",
+   "exit_step": 61,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61001,
+   "path": "dataset_recovery/full/recovery/episode_00001.tar",
+   "exit_step": 207,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61001,
+   "path": "dataset_recovery/full/recovery/episode_00001.tar",
+   "exit_step": 254,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61001,
+   "path": "dataset_recovery/full/recovery/episode_00001.tar",
+   "exit_step": 343,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61001,
+   "path": "dataset_recovery/full/recovery/episode_00001.tar",
+   "exit_step": 411,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61001,
+   "path": "dataset_recovery/full/recovery/episode_00001.tar",
+   "exit_step": 1145,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 59,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 189,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 231,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 289,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 347,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 380,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 453,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 540,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 603,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61019,
+   "path": "dataset_recovery/full/recovery/episode_00019.tar",
+   "exit_step": 684,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 37,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 76,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 129,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 180,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 240,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 316,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 445,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 602,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 634,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 713,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 747,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61013,
+   "path": "dataset_recovery/full/recovery/episode_00013.tar",
+   "exit_step": 885,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 86,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 135,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 284,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 390,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 469,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 517,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 572,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61023,
+   "path": "dataset_recovery/full/recovery/episode_00023.tar",
+   "exit_step": 653,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 39,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 206,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 411,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 462,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 581,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 657,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 704,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 754,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 787,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61028,
+   "path": "dataset_recovery/full/recovery/episode_00028.tar",
+   "exit_step": 844,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 38,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 165,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 236,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 303,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 341,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 372,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 427,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 488,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 554,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 632,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 762,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 897,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 965,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 1026,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61035,
+   "path": "dataset_recovery/full/recovery/episode_00035.tar",
+   "exit_step": 1060,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 37,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 102,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 202,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 277,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 375,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 420,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 588,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 630,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 667,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61005,
+   "path": "dataset_recovery/full/recovery/episode_00005.tar",
+   "exit_step": 698,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 52,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 134,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 253,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 345,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 416,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 484,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 594,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 629,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61021,
+   "path": "dataset_recovery/full/recovery/episode_00021.tar",
+   "exit_step": 710,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 52,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 89,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 167,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 202,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 293,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 329,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 409,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 560,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61048,
+   "path": "dataset_recovery/full/recovery/episode_00048.tar",
+   "exit_step": 616,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 60,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 117,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 171,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 318,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 351,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 445,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 513,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 546,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 581,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 614,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61009,
+   "path": "dataset_recovery/full/recovery/episode_00009.tar",
+   "exit_step": 701,
+   "outcome": "settled"
+  }
+ ],
+ "val": [
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 56,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 196,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 237,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 303,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 407,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 453,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 559,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 636,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62037,
+   "path": "dataset_recovery/full/failure/episode_00037.tar",
+   "exit_step": 711,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 84,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 119,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 212,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 270,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 314,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 363,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 406,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 456,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 487,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 565,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62031,
+   "path": "dataset_recovery/full/failure/episode_00031.tar",
+   "exit_step": 596,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 71,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 149,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 243,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 281,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 320,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 418,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 450,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 512,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62040,
+   "path": "dataset_recovery/full/failure/episode_00040.tar",
+   "exit_step": 558,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 21,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 69,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 144,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 188,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 238,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 548,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 728,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 784,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62023,
+   "path": "dataset_recovery/full/failure/episode_00023.tar",
+   "exit_step": 820,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 49,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 81,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 152,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 192,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 249,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 388,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 428,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 471,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 527,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62018,
+   "path": "dataset_recovery/full/failure/episode_00018.tar",
+   "exit_step": 575,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 39,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 72,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 125,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 262,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 378,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 431,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 511,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 556,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62007,
+   "path": "dataset_recovery/full/failure/episode_00007.tar",
+   "exit_step": 690,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 23,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 148,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 432,
+   "outcome": "left again"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 505,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 591,
+   "outcome": "settled"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 625,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 668,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 748,
+   "outcome": "never back"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 789,
+   "outcome": "back too late"
+  },
+  {
+   "run": "failure",
+   "seed": 62004,
+   "path": "dataset_recovery/full/failure/episode_00004.tar",
+   "exit_step": 821,
+   "outcome": "back too late"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 45,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 143,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 206,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 238,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 276,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 345,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 396,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 428,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60020,
+   "path": "dataset_recovery/full/normal/episode_00020.tar",
+   "exit_step": 518,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60038,
+   "path": "dataset_recovery/full/normal/episode_00038.tar",
+   "exit_step": 44,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60038,
+   "path": "dataset_recovery/full/normal/episode_00038.tar",
+   "exit_step": 210,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60038,
+   "path": "dataset_recovery/full/normal/episode_00038.tar",
+   "exit_step": 444,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 45,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 130,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 188,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 237,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 288,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 391,
+   "outcome": "left again"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 493,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60036,
+   "path": "dataset_recovery/full/normal/episode_00036.tar",
+   "exit_step": 574,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 132,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 224,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 288,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 345,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 424,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 477,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 543,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 600,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60002,
+   "path": "dataset_recovery/full/normal/episode_00002.tar",
+   "exit_step": 670,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60046,
+   "path": "dataset_recovery/full/normal/episode_00046.tar",
+   "exit_step": 73,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60046,
+   "path": "dataset_recovery/full/normal/episode_00046.tar",
+   "exit_step": 197,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60046,
+   "path": "dataset_recovery/full/normal/episode_00046.tar",
+   "exit_step": 233,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60046,
+   "path": "dataset_recovery/full/normal/episode_00046.tar",
+   "exit_step": 308,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60046,
+   "path": "dataset_recovery/full/normal/episode_00046.tar",
+   "exit_step": 382,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60046,
+   "path": "dataset_recovery/full/normal/episode_00046.tar",
+   "exit_step": 460,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60047,
+   "path": "dataset_recovery/full/normal/episode_00047.tar",
+   "exit_step": 43,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60047,
+   "path": "dataset_recovery/full/normal/episode_00047.tar",
+   "exit_step": 199,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60047,
+   "path": "dataset_recovery/full/normal/episode_00047.tar",
+   "exit_step": 315,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60047,
+   "path": "dataset_recovery/full/normal/episode_00047.tar",
+   "exit_step": 405,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60047,
+   "path": "dataset_recovery/full/normal/episode_00047.tar",
+   "exit_step": 529,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 47,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 148,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 187,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 218,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 303,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 412,
+   "outcome": "settled"
+  },
+  {
+   "run": "normal",
+   "seed": 60019,
+   "path": "dataset_recovery/full/normal/episode_00019.tar",
+   "exit_step": 498,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 152,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 217,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 313,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 402,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 465,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 590,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 692,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 753,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61033,
+   "path": "dataset_recovery/full/recovery/episode_00033.tar",
+   "exit_step": 819,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 28,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 176,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 263,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 307,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 362,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 489,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 523,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 604,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61003,
+   "path": "dataset_recovery/full/recovery/episode_00003.tar",
+   "exit_step": 660,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 40,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 87,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 132,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 170,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 244,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 310,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 372,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 488,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 551,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61040,
+   "path": "dataset_recovery/full/recovery/episode_00040.tar",
+   "exit_step": 611,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 41,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 84,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 157,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 224,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 272,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 329,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 453,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61025,
+   "path": "dataset_recovery/full/recovery/episode_00025.tar",
+   "exit_step": 534,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 26,
+   "outcome": "back too late"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 113,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 178,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 230,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 294,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 333,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 381,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 564,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61031,
+   "path": "dataset_recovery/full/recovery/episode_00031.tar",
+   "exit_step": 629,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 24,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 482,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 527,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 638,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 693,
+   "outcome": "left again"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 738,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 793,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61045,
+   "path": "dataset_recovery/full/recovery/episode_00045.tar",
+   "exit_step": 1009,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61004,
+   "path": "dataset_recovery/full/recovery/episode_00004.tar",
+   "exit_step": 198,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61004,
+   "path": "dataset_recovery/full/recovery/episode_00004.tar",
+   "exit_step": 351,
+   "outcome": "never back"
+  },
+  {
+   "run": "recovery",
+   "seed": 61004,
+   "path": "dataset_recovery/full/recovery/episode_00004.tar",
+   "exit_step": 446,
+   "outcome": "settled"
+  },
+  {
+   "run": "recovery",
+   "seed": 61004,
+   "path": "dataset_recovery/full/recovery/episode_00004.tar",
+   "exit_step": 482,
+   "outcome": "settled"
+  }
+ ]
+}

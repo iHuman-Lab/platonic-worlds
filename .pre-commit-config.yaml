@@ -4,6 +4,7 @@ repos:
     rev: v0.1.8 # use latest stable
     hooks:
       - id: ruff
+        exclude: ^src/stl/stlcg\.py$ # vendored copy of StanfordASL/stlcg, kept identical to upstream
 
   - repo: https://github.com/codespell-project/codespell
     rev: v2.2.6

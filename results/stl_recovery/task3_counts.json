@@ -1,0 +1,138 @@
+{
+ "task3": {
+  "train": {
+   "outcomes": {
+    "failure": {
+     "trials": 347,
+     "count": {
+      "settled": 126,
+      "left again": 45,
+      "back too late": 41,
+      "never back": 135
+     },
+     "share": {
+      "settled": 0.3631123919308357,
+      "left again": 0.12968299711815562,
+      "back too late": 0.11815561959654179,
+      "never back": 0.38904899135446686
+     }
+    },
+    "normal": {
+     "trials": 249,
+     "count": {
+      "settled": 242,
+      "left again": 1,
+      "back too late": 6,
+      "never back": 0
+     },
+     "share": {
+      "settled": 0.9718875502008032,
+      "left again": 0.004016064257028112,
+      "back too late": 0.024096385542168676,
+      "never back": 0.0
+     }
+    },
+    "recovery": {
+     "trials": 326,
+     "count": {
+      "settled": 147,
+      "left again": 27,
+      "back too late": 40,
+      "never back": 112
+     },
+     "share": {
+      "settled": 0.450920245398773,
+      "left again": 0.08282208588957055,
+      "back too late": 0.12269938650306748,
+      "never back": 0.34355828220858897
+     }
+    }
+   },
+   "timing_share": 0.22734026745913818,
+   "windows": {
+    "failure": {
+     "windows": 29157,
+     "kept": 26609,
+     "dropped": 2548
+    },
+    "normal": {
+     "windows": 18275,
+     "kept": 18275,
+     "dropped": 0
+    },
+    "recovery": {
+     "windows": 25607,
+     "kept": 24536,
+     "dropped": 1071
+    }
+   }
+  },
+  "val": {
+   "outcomes": {
+    "failure": {
+     "trials": 67,
+     "count": {
+      "settled": 25,
+      "left again": 5,
+      "back too late": 9,
+      "never back": 28
+     },
+     "share": {
+      "settled": 0.373134328358209,
+      "left again": 0.07462686567164178,
+      "back too late": 0.13432835820895522,
+      "never back": 0.417910447761194
+     }
+    },
+    "normal": {
+     "trials": 48,
+     "count": {
+      "settled": 47,
+      "left again": 1,
+      "back too late": 0,
+      "never back": 0
+     },
+     "share": {
+      "settled": 0.9791666666666666,
+      "left again": 0.020833333333333332,
+      "back too late": 0.0,
+      "never back": 0.0
+     }
+    },
+    "recovery": {
+     "trials": 57,
+     "count": {
+      "settled": 25,
+      "left again": 6,
+      "back too late": 5,
+      "never back": 21
+     },
+     "share": {
+      "settled": 0.43859649122807015,
+      "left again": 0.10526315789473684,
+      "back too late": 0.08771929824561403,
+      "never back": 0.3684210526315789
+     }
+    }
+   },
+   "timing_share": 0.20161290322580644,
+   "windows": {
+    "failure": {
+     "windows": 4824,
+     "kept": 4691,
+     "dropped": 133
+    },
+    "normal": {
+     "windows": 3651,
+     "kept": 3651,
+     "dropped": 0
+    },
+    "recovery": {
+     "windows": 5228,
+     "kept": 4910,
+     "dropped": 318
+    }
+   }
+  }
+ }
+}

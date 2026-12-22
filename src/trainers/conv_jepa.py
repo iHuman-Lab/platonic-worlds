@@ -3,14 +3,22 @@ import copy
 import pytorch_lightning as pl
 import torch
 import torch.nn.functional as F
+from pytorch_lightning.callbacks import ModelCheckpoint
 from pytorch_lightning.loggers import TensorBoardLogger
 from torchmetrics.classification import BinaryAUROC, BinaryRecall
 
+from dataset.torch_dataset import recovery_config, recovery_loaders
 from models.conv_jepa import ConvEncoder
 from stl.constraints import constraint_margins, constraint_names
 from stl.specs import SpecSet
+from utils import save_results
 
-PROGRESS_BAR_METRICS = ("jepa", "jepa_last", "copy_last", "jepa_wrong_last", "stl")
+PROGRESS_BAR_METRICS = ("jepa", "jepa_last", "copy_last", "copy_target_last", "jepa_wrong_last", "stl")
+
+
+def world_model_config(config: dict) -> dict:
+    """The recovery-study config with the world_model overrides applied to the top-level settings."""
+    return {**recovery_config(config), **config["world_model"]["overrides"]}
 
 
 class ConvJEPA(pl.LightningModule):
@@ -40,6 +48,7 @@ class ConvJEPA(pl.LightningModule):
         self.ema = config["conv_jepa_ema"]
         self.reg_coeff = config["conv_jepa_reg"]
         self.lr = config["conv_jepa_lr"]
+        self.cosine_lr = config["conv_jepa_cosine_lr"]
         self.weight_decay = config["conv_jepa_weight_decay"]
         self.constraint_weight = config["conv_jepa_constraint_weight"]
         self.constraint_to_encoder = config["conv_jepa_constraint_to_encoder"]
@@ -143,6 +152,9 @@ class ConvJEPA(pl.LightningModule):
             # Do the actions matter? Rolling out with another sample's actions should hurt.
             wrong = (self.rollout(z, taken.roll(1, dims=0)) - tgt).abs().mean(dim=(0, 2))
             copy_steps = (z.detach().unsqueeze(1) - tgt).abs().mean(dim=(0, 2))
+            # The same copy baseline, with the present also encoded by the teacher
+            present = F.layer_norm(self.target(context), (self.dim,))
+            copy_target_steps = (present.unsqueeze(1) - tgt).abs().mean(dim=(0, 2))
         constraint, now_pair, last_pair = self.constraint_losses(z, rolled, margins)
         losses = {
             "loss": jepa_steps.mean()
@@ -153,6 +165,7 @@ class ConvJEPA(pl.LightningModule):
             "jepa": jepa_steps.mean(),
             "jepa_last": jepa_steps[-1],
             "copy_last": copy_steps[-1],
+            "copy_target_last": copy_target_steps[-1],
             "jepa_wrong": wrong.mean(),
             "jepa_wrong_last": wrong[-1],
             "reg": reg,
@@ -199,17 +212,56 @@ class ConvJEPA(pl.LightningModule):
             + list(self.pred.parameters())
             + list(self.constraint_head.parameters())
         )
-        return torch.optim.AdamW(params, lr=self.lr, weight_decay=self.weight_decay)
+        optimizer = torch.optim.AdamW(params, lr=self.lr, weight_decay=self.weight_decay)
+        if not self.cosine_lr:
+            return optimizer
+        # Stepped once per epoch: the rate falls from conv_jepa_lr to 0 by the last epoch
+        schedule = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=self.trainer.max_epochs)
+        return {"optimizer": optimizer, "lr_scheduler": schedule}
 
 
-def train_conv_jepa(config: dict, loaders: dict) -> None:
-    """Train ConvJEPA on the train loader and validate on the val loader."""
+def load_world_model(config: dict) -> ConvJEPA:
+    """The task 4 world model with its saved weights, frozen."""
+    cfg = world_model_config(config)
+    model = ConvJEPA(cfg)
+    # weights_only=False: a Lightning checkpoint also stores callback and loop state; the file is our own
+    checkpoint = torch.load(cfg["conv_jepa_checkpoint"], map_location="cpu", weights_only=False)
+    model.load_state_dict(checkpoint["state_dict"])
+    return model.eval().requires_grad_(False)
+
+
+def train_conv_jepa(config: dict, loaders: dict) -> dict[str, float]:
+    """Train ConvJEPA on the train loader and validate on the val loader; return the kept model's metrics.
+
+    With conv_jepa_select_by set, the epoch with the lowest value of that val metric is kept,
+    saved and measured again on val; otherwise the last epoch is kept.
+    """
+    select_by = config["conv_jepa_select_by"]
+    callbacks = []
+    if select_by is not None:
+        callbacks.append(ModelCheckpoint(monitor=select_by, mode="min", save_top_k=1))
     trainer = pl.Trainer(
-        logger=TensorBoardLogger(config["log_dir"], name="car_racing/conv_jepa"),
+        logger=TensorBoardLogger(config["log_dir"], name=config["conv_jepa_log_name"]),
         accelerator="gpu" if torch.cuda.is_available() else "cpu",
         devices=1,
         max_epochs=config["epochs"],
         log_every_n_steps=config["log_every_n_steps"],
+        callbacks=callbacks,
     )
-    trainer.fit(ConvJEPA(config), loaders["train"], loaders["val"])
+    model = ConvJEPA(config)
+    trainer.fit(model, loaders["train"], loaders["val"])
+    metrics = {name: float(value) for name, value in trainer.callback_metrics.items()}
+    if select_by is not None:
+        best = trainer.validate(model, loaders["val"], ckpt_path="best")[0]
+        metrics = {name: float(value) for name, value in best.items()}
     trainer.save_checkpoint(config["conv_jepa_checkpoint"])
+    return metrics
+
+
+def train_world_model(config: dict) -> dict[str, float]:
+    """Task 4: train the ordinary world model on the recovery split and save its final val metrics."""
+    cfg = world_model_config(config)
+    metrics = train_conv_jepa(cfg, recovery_loaders(cfg))
+    val = {name: value for name, value in metrics.items() if name.startswith("val/")}
+    save_results(config["world_model"]["results_file"], "task4", val)
+    return val

@@ -13,7 +13,10 @@ import numpy as np
 import torch
 import torch.nn.functional as F
 
+from env.road_geometry import STATE_NAMES
+
 RGB_TO_GREY = (0.299, 0.587, 0.114)
+SPEED = STATE_NAMES.index("speed")
 
 
 class Grayscale:
@@ -119,6 +122,12 @@ def sliding_windows(
         first_step = step - window + 1
         if len(frames) == window and (first_step - skip_intro) % stride == 0:
             yield frames
+
+
+def is_moving(frames: list[dict], stop_speed: float) -> bool:
+    """False only if the car is below stop_speed at every frame of the window."""
+    speeds = np.array([frame["state.npy"][SPEED] for frame in frames])
+    return bool((speeds >= stop_speed).any())
 
 
 def window_to_state_tensors(frames: list[dict]) -> dict[str, torch.Tensor]:

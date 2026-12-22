@@ -9,6 +9,8 @@ from __future__ import annotations
 import torch
 import torch.nn.functional as F
 
+from models.common_space import CommonSpace
+from models.constraint_dynamics import ConstraintDynamics
 from stl.representation import to_margins
 from trainers.dynamics_trainer import load_dynamics
 from trainers.encoder_trainer import inputs_and_targets
@@ -56,15 +58,20 @@ def same_situation(e: dict, anchor: int, cfg: dict, gen: torch.Generator) -> dic
     }
 
 
+def upper_distances(x: torch.Tensor, upper: torch.Tensor) -> torch.Tensor:
+    """Pairwise distances between the rows of x, at the above-diagonal index pairs in upper [2, pairs]."""
+    return torch.cdist(x, x)[upper[0], upper[1]]
+
+
 def same_geometry(e: dict, anchor: int, cfg: dict, gen: torch.Generator) -> dict:
     """Correlation of pairwise distances: each modality's embeddings against the constraint vector's, and each other."""
     idx = torch.randperm(len(e["z"]), generator=gen)[: cfg["geometry_subset"]]
     upper = torch.triu_indices(len(idx), len(idx), offset=1)
-    d = lambda x: torch.cdist(x, x)[upper[0], upper[1]]
-    d_z = d(e["z"][idx])
+    d_z = upper_distances(e["z"][idx], upper)
     result = {}
     for label, dims in (("anchored", slice(0, anchor)), ("all", slice(None))):
-        d_image, d_state = d(e["c_image"][idx][:, dims]), d(e["c_state"][idx][:, dims])
+        d_image = upper_distances(e["c_image"][idx][:, dims], upper)
+        d_state = upper_distances(e["c_state"][idx][:, dims], upper)
         result[label] = {
             "image_vs_constraint": pearson(d_image, d_z), "state_vs_constraint": pearson(d_state, d_z),
             "image_vs_state": pearson(d_image, d_state),
@@ -85,15 +92,23 @@ def fit_probe(x_train, y_train, x_test, y_test, cfg: dict) -> float:
     return (((x_test @ w + b) > 0).float() == y_test).float().mean().item()
 
 
+def modality_labels(count: int) -> torch.Tensor:
+    """Probe labels for count image rows followed by count state rows: 0 for image, 1 for state."""
+    return torch.cat([torch.zeros(count), torch.ones(count)])
+
+
+def paired_rows(e: dict, lo: int, hi: int, dims: slice) -> torch.Tensor:
+    """Image embeddings of windows lo..hi, then state embeddings of the same windows, restricted to dims."""
+    return torch.cat([e["c_image"][lo:hi, dims], e["c_state"][lo:hi, dims]])
+
+
 def modality_probe(e: dict, anchor: int, cfg: dict, gen: torch.Generator) -> dict:
     """Can a linear probe tell image embeddings from state embeddings of the same windows? 0.5 is chance."""
     n, result = len(e["z"]), {}
     split = int(cfg["probe_train_fraction"] * n)
-    labels = lambda count: torch.cat([torch.zeros(count), torch.ones(count)])
     for label, dims in (("anchored", slice(0, anchor)), ("all", slice(None))):
-        x = lambda lo, hi: torch.cat([e["c_image"][lo:hi, dims], e["c_state"][lo:hi, dims]])
-        x_train, x_test, y_test = x(0, split), x(split, n), labels(n - split)
-        y_train = labels(split)
+        x_train, x_test, y_test = paired_rows(e, 0, split, dims), paired_rows(e, split, n, dims), modality_labels(n - split)
+        y_train = modality_labels(split)
         result[label] = {
             "accuracy": fit_probe(x_train, y_train, x_test, y_test, cfg),
             "shuffled_label_accuracy": fit_probe(x_train, y_train[torch.randperm(len(y_train), generator=gen)], x_test, y_test, cfg),
@@ -101,18 +116,30 @@ def modality_probe(e: dict, anchor: int, cfg: dict, gen: torch.Generator) -> dic
     return result
 
 
+def step_gaps(a: torch.Tensor, b: torch.Tensor, dims: slice, steps: dict[str, int]) -> dict[str, float]:
+    """Mean squared difference between two predicted futures [windows, horizon, dim] at each named step, over dims."""
+    return {name: (a[:, index, dims] - b[:, index, dims]).pow(2).mean().item() for name, index in steps.items()}
+
+
+def decoded_margins(
+    pred: torch.Tensor, model: CommonSpace, dynamics: ConstraintDynamics, name: str, config: dict
+) -> torch.Tensor:
+    """Constraint margins of predicted embeddings, decoded to states and denormalized, on the CPU."""
+    states = dynamics.denormalize(model.decoder(pred.to(dynamics.mean.device)))
+    return to_margins(name, states, config).cpu()
+
+
 def same_prediction(e: dict, model, dynamics, name: str, config: dict, anchor: int, gen: torch.Generator) -> dict:
     """Gap between the futures predicted from the two modalities, in embedding and in margin space."""
     steps = {"step1": 0, "step4": 3, "step8": 7}
-    gap = lambda a, b, dims: {s: (a[:, i, dims] - b[:, i, dims]).pow(2).mean().item() for s, i in steps.items()}
     shuffled = e["pred_state"][torch.randperm(len(e["z"]), generator=gen)]
-    margins = lambda pred: to_margins(name, dynamics.denormalize(model.decoder(pred.to(dynamics.mean.device))), config).cpu()
-    m_image, m_state = margins(e["pred_image"]), margins(e["pred_state"])
+    m_image = decoded_margins(e["pred_image"], model, dynamics, name, config)
+    m_state = decoded_margins(e["pred_state"], model, dynamics, name, config)
     return {
-        "embedding_gap_image_vs_state_anchored": gap(e["pred_image"], e["pred_state"], slice(0, anchor)),
-        "embedding_gap_shuffled_pairs_anchored": gap(e["pred_image"], shuffled, slice(0, anchor)),
-        "embedding_gap_image_vs_target_all": gap(e["pred_image"], e["target"], slice(None)),
-        "embedding_gap_state_vs_target_all": gap(e["pred_state"], e["target"], slice(None)),
+        "embedding_gap_image_vs_state_anchored": step_gaps(e["pred_image"], e["pred_state"], slice(0, anchor), steps),
+        "embedding_gap_shuffled_pairs_anchored": step_gaps(e["pred_image"], shuffled, slice(0, anchor), steps),
+        "embedding_gap_image_vs_target_all": step_gaps(e["pred_image"], e["target"], slice(None), steps),
+        "embedding_gap_state_vs_target_all": step_gaps(e["pred_state"], e["target"], slice(None), steps),
         "margin_gap_image_vs_state_step8": (m_image[:, 7] - m_state[:, 7]).pow(2).mean().item(),
     }
 

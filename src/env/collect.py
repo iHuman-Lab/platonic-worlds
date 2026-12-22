@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+import json
+import os
 import tempfile
 from collections import deque
+from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import pygame
@@ -11,10 +15,12 @@ import pygame
 from env.configuration import SIMULATION_FPS
 from env.episode_data import (
     EpisodeData,
+    build_dataset_info,
     build_episode_summary,
     capture_image,
     save_episode,
 )
+from env.race_env import FinishLineCarRacing
 from env.random_road_agent import RandomRoadAgent
 from env.road_geometry import extract_state
 
@@ -146,6 +152,57 @@ def collect_episode(environment, args, episode_id, output_dir):
                 image_file,
             )
     return summary
+
+
+def make_environment(args: SimpleNamespace) -> FinishLineCarRacing:
+    """Build the environment; headless machines get SDL's dummy video driver."""
+    if not args.render and not (
+        os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY")
+    ):
+        os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+    return FinishLineCarRacing(
+        continuous=True,
+        render_mode="human" if args.render else None,
+        domain_randomize=args.domain_randomize,
+    )
+
+
+def collect_dataset(args: SimpleNamespace) -> None:
+    """Record args.episodes tracks into a new folder args.output, one tar each."""
+    args = SimpleNamespace(**vars(args))
+    args.render = args.render or args.collection_mode == "watch"
+    collecting = args.collection_mode != "watch"
+    output_dir = Path(args.output).resolve()
+    if collecting:
+        output_dir.mkdir(parents=True)  # fails if the dataset already exists
+
+    dataset_info = build_dataset_info(args)
+    environment = make_environment(args)
+    try:
+        for episode_id in range(args.episodes):
+            summary = collect_episode(environment, args, episode_id, output_dir)
+            dataset_info["episodes"].append(summary)
+            if collecting:
+                with (output_dir / "data_info.json").open("w") as info_file:
+                    json.dump(dataset_info, info_file, indent=2)
+            print(
+                f"[{episode_id + 1}/{args.episodes}] seed={summary['seed']} "
+                f"steps={summary['num_actions']} lap={summary['lap_progress']:.1%} "
+                f"stop={summary['stop_reason']}"
+            )
+            if summary["stop_reason"] == "user_closed":
+                break
+    finally:
+        environment.close()
+    if collecting:
+        print(f"Saved dataset to: {output_dir}")
+
+
+def recovery_run_args(config: dict, run: str) -> SimpleNamespace:
+    """Settings for one recovery-study run: the shared settings plus the run's own."""
+    cfg = config["collect_recovery"]
+    output = str(Path(cfg["output_root"]) / run)
+    return SimpleNamespace(**cfg["common"], **cfg["runs"][run], output=output)
 
 
 def user_requested_exit():
