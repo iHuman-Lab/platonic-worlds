@@ -1,6 +1,23 @@
 """Keep one pending observation until its outgoing action is known."""
 
-from data.sawyer_episode_tar import write_sample
+from data.sawyer.episode_tar import write_sample
+from env.sawyer.configuration import ACTION_NAMES, EXTRA_NAMES, STATE_FIELDS
+
+
+def build_sawyer_dataset_info(cfg):
+    """Manifest for a Sawyer run: settings plus one summary per collected episode."""
+    return {
+        "environment": cfg["environment"],
+        "collection": cfg["collect"],
+        "state_fields": STATE_FIELDS,
+        "extra_names": EXTRA_NAMES,
+        "action_names": ACTION_NAMES,
+        "frame_skip": 1,
+        "episodes": [],
+        "frame": "world",
+        "quaternion": "xyzw",
+        "units": "SI",
+    }
 
 
 class Recorder:

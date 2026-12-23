@@ -20,13 +20,14 @@ from dataset.pre_process import (
     window_to_state_tensors,
     window_to_tensors,
 )
+from utils import MANIFEST
 
 
 def list_episodes(root: str) -> list[dict]:
     """Discover episodes from each run’s data_info.json."""
     episodes = []
     frame_skips = set()
-    for info_path in sorted(Path(root).glob("*/data_info.json")):
+    for info_path in sorted(Path(root).glob(f"*/{MANIFEST}")):
         with info_path.open() as info_file:
             info = json.load(info_file)
         frame_skips.add(info["frame_skip"])
@@ -135,7 +136,7 @@ def load_sawyer_scenes(root):
     scenes = {}
     settings = set()
     seen = set()
-    for path in Path(root).glob("*/data_info.json"):
+    for path in Path(root).glob(f"*/{MANIFEST}"):
         info = json.loads(path.read_text())
         settings.add(
             (

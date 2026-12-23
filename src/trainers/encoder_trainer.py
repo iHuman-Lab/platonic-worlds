@@ -25,7 +25,7 @@ from dataset.torch_dataset import create_dataloader, list_episodes, split_episod
 from models.constraint_dynamics import ConstraintDynamics
 from models.constraint_encoder import ConstraintEncoder
 from stl.constraints import constraint_names
-from env.road_geometry import STATE_NAMES
+from env.car.road_geometry import STATE_NAMES
 from stl.representation import represent, to_margins
 from trainers.dynamics_trainer import load_dynamics
 from utils import save_results

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import numpy as np
 from gymnasium.envs.box2d.car_racing import TRACK_WIDTH, CarRacing
-from env.road_geometry import TrackGeometry
+from env.car.road_geometry import TrackGeometry
 
 
 class FinishLineTracker:

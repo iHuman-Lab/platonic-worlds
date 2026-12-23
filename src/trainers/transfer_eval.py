@@ -15,8 +15,8 @@ import torch
 from torch.utils.data import DataLoader
 
 from dataset.torch_dataset import create_dataloader, list_episodes, split_episodes
-from env.palette import road_grass_contrast
-from env.random_road_agent import MODE_BABBLE
+from env.car.palette import road_grass_contrast
+from env.car.random_road_agent import MODE_BABBLE
 from models.constraint_dynamics import ConstraintDynamics
 from models.constraint_encoder import ConstraintEncoder
 from stl.constraints import constraint_margins

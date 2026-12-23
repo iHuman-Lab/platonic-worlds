@@ -89,3 +89,30 @@ def save_results(path: str, key: str, results: dict) -> None:
         results_file.seek(0)
         results_file.truncate()
         results_file.write(json.dumps(stored, indent=1))
+
+
+MODES = ("images", "data", "watch")
+MANIFEST = "data_info.json"
+
+
+def collection_mode(options: dict) -> str:
+    """Return the collection mode from a collect block, rejecting an unknown one."""
+    mode = options["collection_mode"]
+    if mode not in MODES:
+        raise ValueError(f"Expected collection_mode in {MODES}")
+    return mode
+
+
+def create_run(output: Path, info: dict) -> None:
+    """Open output for a new run, refusing to write into a collected dataset."""
+    if (output / MANIFEST).exists():
+        raise FileExistsError(f"{output} already holds a collection")
+    output.mkdir(parents=True, exist_ok=True)
+    write_manifest(output, info)
+
+
+def write_manifest(output: Path, info: dict) -> None:
+    """Rewrite the manifest via a temp file, so a crash keeps the last good copy."""
+    temp = output / "data_info.tmp"
+    temp.write_text(json.dumps(info, indent=2, allow_nan=False))
+    temp.replace(output / MANIFEST)

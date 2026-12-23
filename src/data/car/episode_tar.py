@@ -13,7 +13,7 @@ from typing import Iterator
 import numpy as np
 import webdataset as wds
 
-from env.configuration import CONTROLLER_DETAIL_NAMES
+from env.car.configuration import CONTROLLER_DETAIL_NAMES
 
 
 def build_samples(arrays: dict) -> Iterator[dict]:

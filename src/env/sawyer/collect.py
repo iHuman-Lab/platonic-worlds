@@ -1,24 +1,25 @@
 """Run the existing Sawyer controller and optionally record every step."""
 
-import argparse
-import json
 import time
-from contextlib import closing
 from pathlib import Path
 
+import numpy as np
 import webdataset as wds
 
+from dataset.torch_dataset import list_episodes
 from env.sawyer.assembly_agent import Assembly, AssemblyConfig
-from env.sawyer.configuration import ACTION_NAMES, EXTRA_NAMES, STATE_FIELDS
-from env.sawyer.environment import create_environment
 from env.sawyer.episode_data import Recorder
 from env.sawyer.motion import MotionError
 from env.sawyer.observations import observation, scene_info
-from utils import load_config
+from utils import MANIFEST
 
 
-def run_episode(env, config=None, *, recorder=None):
+def run_episode(env, config=None, *, recorder=None, seed=None):
     """Reset and run one episode in create_environment(autonomous=True)."""
+    if seed is not None:
+        # Robosuite 1.5.2 has no seed(); the sampler streams are respawned
+        # from env.rng at each reset, so reassigning it fixes this episode's layout.
+        env.rng = np.random.default_rng(seed)
     env.reset()
     arm = env.robots[0].part_controllers["right"]
     if arm.name != "JOINT_POSITION" or arm.input_type != "absolute":
@@ -56,77 +57,33 @@ def collect_episode(env, controller, recorder=None):
     return controller.result()
 
 
-def record_episode(env, output, index, options):
+def record_episode(env, output, index, options, seed):
     path = output / f"episode_{index:05d}.tar"
     partial = path.with_suffix(".partial")
     with wds.TarWriter(str(partial)) as writer:
         recorder = Recorder(writer, options["collection_mode"] == "images")
-        result = run_episode(env, recorder=recorder)
+        result = run_episode(env, recorder=recorder, seed=seed)
         summary = recorder.finish(result)
     if result.success or options["keep_failed_episodes"]:
         partial.rename(path)
-        summary.update(
-            episode_id=index, reset_index=index, seed=options["seed"]
-        )
+        summary.update(episode_id=index, reset_index=index, seed=seed)
     else:
         partial.unlink()
         summary = None
     return result, summary
 
 
-def collect_sawyer_data(config):
-    cfg = config["sawyer"]
-    options = cfg["collect"]
-    mode = options["collection_mode"]
-    if mode not in ("images", "data", "watch") or options["episodes"] < 1:
-        raise ValueError(
-            "Expected images, data or watch and positive episodes"
-        )
-    output = Path(options["output"])
-    if mode != "watch":
-        output.mkdir(parents=True)
-    info = {
-        "environment": cfg["environment"],
-        "collection": options,
-        "state_fields": STATE_FIELDS,
-        "extra_names": EXTRA_NAMES,
-        "action_names": ACTION_NAMES,
-        "frame_skip": 1,
-        "episodes": [],
-        "frame": "world",
-        "quaternion": "xyzw",
-        "units": "SI",
-    }
-    env = create_environment(
-        **cfg["environment"],
-        seed=options["seed"],
-        autonomous=True,
-        render=options["render"] or mode == "watch",
-        camera_obs=False,
-        record_images=mode == "images",
-        show_workspace_cameras=options["show_workspace_cameras"],
+def next_free_seed(cfg, options):
+    """Advance the base seed past every seed already recorded under the dataset root."""
+    base = options["seed"]
+    root = Path(cfg["dataset"]["root"])
+    recorded = (
+        {episode["seed"] for episode in list_episodes(root)}
+        if any(root.glob(f"*/{MANIFEST}"))
+        else set()
     )
-    with closing(env):
-        for index in range(options["episodes"]):
-            if mode == "watch":
-                result = run_episode(env)
-            else:
-                result, summary = record_episode(env, output, index, options)
-                if summary:
-                    info["episodes"].append(summary)
-                temp = output / "data_info.tmp"
-                temp.write_text(json.dumps(info, indent=2, allow_nan=False))
-                temp.replace(output / "data_info.json")
-            print(
-                f"Episode {index}: {result.steps} steps, "
-                f"{result.reason or result.state}"
-            )
-    return info
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(
-        description="Collect Sawyer episodes using configs/sawyer.yaml."
-    )
-    parser.parse_args()
-    collect_sawyer_data(load_config("configs"))
+    while any(base + i in recorded for i in range(options["episodes"])):
+        base += 1
+    if base != options["seed"]:
+        print(f"Seeds from {options['seed']} are collected; using {base}")
+    return base

@@ -10,8 +10,8 @@ from __future__ import annotations
 
 import torch
 
-from env.configuration import EXTRA_NAMES
-from env.road_geometry import STATE_NAMES
+from env.car.configuration import EXTRA_NAMES
+from env.car.road_geometry import STATE_NAMES
 
 STATE_INDEX = {name: index for index, name in enumerate(STATE_NAMES)}
 EXTRA_INDEX = {name: index for index, name in enumerate(EXTRA_NAMES)}

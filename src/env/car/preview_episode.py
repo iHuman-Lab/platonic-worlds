@@ -9,8 +9,8 @@ import numpy as np
 import pygame
 import webdataset as wds
 
-from env.random_road_agent import MODE_NAMES
-from env.road_geometry import STATE_NAMES
+from env.car.random_road_agent import MODE_NAMES
+from env.car.road_geometry import STATE_NAMES
 
 
 def load_episode(filename):

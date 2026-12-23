@@ -3,7 +3,7 @@
 import cv2
 import numpy as np
 
-from data.sawyer_episode_tar import read_episode
+from data.sawyer.episode_tar import read_episode
 from utils import load_config
 
 
