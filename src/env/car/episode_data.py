@@ -8,15 +8,15 @@ import gymnasium as gym
 import numpy as np
 from PIL import Image
 
-from data.episode_tar import write_episode_tar
-from env.configuration import (
+from data.car.episode_tar import write_episode_tar
+from env.car.configuration import (
     CONTROLLER_DETAIL_NAMES,
     EXTRA_NAMES,
     IMAGE_SIZES,
     SIMULATION_FPS,
 )
-from env.random_road_agent import MODE_NAMES
-from env.road_geometry import STATE_NAMES, STATE_UNITS
+from env.car.random_road_agent import MODE_NAMES
+from env.car.road_geometry import STATE_NAMES, STATE_UNITS
 
 
 @dataclass

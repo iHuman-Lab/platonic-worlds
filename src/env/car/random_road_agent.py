@@ -11,7 +11,7 @@ import math
 
 import numpy as np
 
-from env.road_geometry import RoadContext, TrackGeometry, wrap_angle
+from env.car.road_geometry import RoadContext, TrackGeometry, wrap_angle
 
 MODE_NORMAL = 0
 MODE_RECOVERY = 1

@@ -8,15 +8,15 @@ from collections import deque
 import numpy as np
 import pygame
 
-from env.configuration import SIMULATION_FPS
-from env.episode_data import (
+from env.car.configuration import SIMULATION_FPS
+from env.car.episode_data import (
     EpisodeData,
     build_episode_summary,
     capture_image,
     save_episode,
 )
-from env.random_road_agent import RandomRoadAgent
-from env.road_geometry import extract_state
+from env.car.random_road_agent import RandomRoadAgent
+from env.car.road_geometry import extract_state
 
 
 def step_repeated(environment, action, frame_skip, yaw_changes):

@@ -1,0 +1,10 @@
+-e .
+numpy>=1.26,<2
+mujoco==3.3.7
+robosuite==1.5.2
+scipy
+opencv-python<4.12
+PyYAML
+Pillow
+webdataset==1.0.2
+torch>=2

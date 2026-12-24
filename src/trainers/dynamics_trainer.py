@@ -14,7 +14,7 @@ import torch
 from torchmetrics.classification import BinaryAUROC
 
 from dataset.torch_dataset import load_state_windows
-from env.random_road_agent import MODE_BABBLE
+from env.car.random_road_agent import MODE_BABBLE
 from models.constraint_dynamics import ConstraintDynamics
 from stl.constraints import constraint_margins, constraint_names
 from stl.representation import represent, to_margins

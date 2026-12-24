@@ -12,7 +12,7 @@ A constraint-space representation learning which can provide a modality-independ
 ├── src/
 │   ├── main.py         # Entry point
 │   ├── utils.py        # Utility functions including skip_run context manager
-│   ├── env/            # CarRacing data collection and replay
+│   ├── env/            # CarRacing and Sawyer collection and replay
 │   ├── data/           # Data loading and saving scripts
 │   ├── dataset/        # Dataset preparation and loaders
 │   ├── stl/            # Physical constraints and STL robustness
@@ -156,14 +156,20 @@ pre-commit run --all-files
 
 ```text
 src/env/
-  collect.py           # collect_episode(): one full simulation and recording loop
-  configuration.py     # Shared constants (image sizes, simulation fps)
-  episode_data.py      # Recording buffers, images, metadata, file export
-  race_env.py          # Gym environment, lap detection, finish-line rendering
-  random_road_agent.py # Road following, exploration, recovery controls
-  road_geometry.py     # Track projection and physical-state extraction
-  preview_episode.py   # Saved-episode replay
+  car/
+    collect.py           # collect_episode(): one full simulation and recording loop
+    configuration.py     # Shared constants (image sizes, simulation fps)
+    episode_data.py      # Recording buffers, images, metadata, file export
+    race_env.py          # Gym environment, lap detection, finish-line rendering
+    random_road_agent.py # Road following, exploration, recovery controls
+    road_geometry.py     # Track projection and physical-state extraction
+    preview_episode.py   # Saved-episode replay
+  sawyer/                # MuJoCo/robosuite nut assembly (see configs/sawyer.yaml)
 ```
+
+Both collectors share the run-folder bookkeeping in `src/utils.py`: the
+`collection_mode` check, `create_run()` (refuses to write into a collected
+dataset) and `write_manifest()` (rewrites `data_info.json` atomically).
 
 ### Setup
 

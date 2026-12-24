@@ -1,0 +1,26 @@
+sawyer:
+  environment:
+    control_freq: 25
+    horizon: 1200
+    random_pole: false
+  collect:
+    episodes: 50
+    seed: 42
+    output: dataset_sawyer/run1
+    collection_mode: images  # images, data, watch
+    render: false
+    show_workspace_cameras: true
+    keep_failed_episodes: true
+  dataset:
+    root: dataset_sawyer
+    split_file: dataset_sawyer/split.json
+    val_per_run: 3
+    test_per_run: 2
+    window_length: 10
+    stride: 1
+    image_size: 224
+    batch_size: 4
+    num_workers: 0
+  preview:
+    episode: dataset_sawyer/run1/episode_00000.tar
+    fps: 25

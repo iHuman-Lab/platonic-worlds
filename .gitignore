@@ -93,7 +93,8 @@ celerybeat-schedule
 # virtualenv
 .venv
 venv/
-ENV/
+# Anchored: unanchored ENV/ also matches src/env/ on case-insensitive filesystems.
+/ENV/
 
 # Spyder project settings
 .spyderproject
@@ -136,3 +137,6 @@ tb_logs/
 /dataset_*/
 /plans/
 /report/*
+
+tests/test_sawyer_assembly.py
+tests/test_sawyer_collection.py
